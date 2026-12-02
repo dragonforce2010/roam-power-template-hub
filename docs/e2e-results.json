@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-02T05:25:04.966Z",
+  "results": [
+    {
+      "name": "installs as developer extension",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "single UI after install (3 root(s))",
+      "ok": true,
+      "detail": "{\"roots\":3,\"styles\":1,\"nodes\":1,\"classes\":[],\"api\":\"object\"}"
+    },
+    {
+      "name": "single UI after reload (Roam loads twice)",
+      "ok": true,
+      "detail": "{\"roots\":3,\"styles\":1,\"nodes\":1,\"classes\":[],\"api\":\"object\"}"
+    },
+    {
+      "name": "the gallery opens with templates listed",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "search finds the template under its nested category (AC-1, AC-5)",
+      "ok": true,
+      "detail": "{\"listed\":[\"Client kickoff\"],\"meta\":\"Lab Demo › Clients · ${input:Client} kickoff ${today}\"}"
+    },
+    {
+      "name": "attribute blocks on category pages are not templates",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "the empty block became the H2 with fields and today filled (AC-2, AC-3)",
+      "ok": true,
+      "detail": "{\"string\":\"Globex kickoff [[December 1st, 2026]]\",\"heading\":2,\"kids\":[\"Attendees:: Ann, Bo\",\"Status:: Planned\",\"Notes\"],\"siblings\":[\"Plugin:: [[Template Hub]]\",\"Type:: #[[Plugin Demo]]\",\"Demo:: insert a template with fields\",\"Meeting log\",\"Globex kickoff [[December 1st, 2026]]\",\"Next steps\"]}"
+    },
+    {
+      "name": "defaults and selects are applied; ${cursor} removed",
+      "ok": true,
+      "detail": "[\"Attendees:: Ann, Bo\",\"Status:: Planned\",\"Notes\"]"
+    },
+    {
+      "name": "following template blocks are inserted after it (AC-6)",
+      "ok": true,
+      "detail": "[\"Plugin:: [[Template Hub]]\",\"Type:: #[[Plugin Demo]]\",\"Demo:: insert a template with fields\",\"Meeting log\",\"Globex kickoff [[December 1st, 2026]]\",\"Next steps\"]"
+    },
+    {
+      "name": "the caret lands where ${cursor} was",
+      "ok": true,
+      "detail": "Notes"
+    },
+    {
+      "name": "Undo restores the empty block and removes the inserted blocks (AC-4)",
+      "ok": true,
+      "detail": "{\":block/string\":\"\"}"
+    },
+    {
+      "name": "disable leaves no styles, nodes, classes or API",
+      "ok": true,
+      "detail": "{\"roots\":0,\"styles\":0,\"nodes\":0,\"classes\":[],\"api\":\"undefined\"}"
+    },
+    {
+      "name": "re-enable mounts exactly once",
+      "ok": true,
+      "detail": "{\"roots\":3,\"styles\":1,\"nodes\":1,\"classes\":[],\"api\":\"object\"}"
+    }
+  ]
+}
