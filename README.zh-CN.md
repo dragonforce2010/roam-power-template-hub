@@ -1,12 +1,16 @@
 # Roam Power Template Hub 模板库
 
-**所有 Roam 模板集中在一个可搜索的模板库——用 roam/templates/* 分类页组织，插入前预览，一个表单填完 ${input:Client}、${today} 等变量。**
+**别再到处翻模板了。输入 /Template Hub，搜索、预览、一次填好空，回车。你已有的 roam/templates 直接能用。**
 
-![Roam Power Template Hub](docs/media/hero.png)
+![Roam Power Template Hub](https://raw.githubusercontent.com/dragonforce2010/roam-power-template-hub/main/docs/media/market.gif)
 
-[English](README.md)
+- 🔎 **按名字找，按内容也能找。**
+- 📝 **所有空格合成一张小表单。** 客户、日期、状态，只问一次。
+- 📦 **不用搬家。** 直接读你已有的模板。
 
-## 为什么用它
+[English](https://github.com/dragonforce2010/roam-power-template-hub/blob/main/README.md)
+
+## 细节
 
 - **零迁移。** 读取 Roam 原生模板（`roam/templates`、`#roam/templates`），以及 `roam/templates/Work/Meetings` 这类分类页。
 - **查找、预览、插入。** 按名称、分类和内容模糊搜索；收藏与最近使用；实时预览。
@@ -25,7 +29,7 @@
 2. 搜索、回车、填写字段、再回车。
 3. 右键任意块 → **Save as template**，保存到某个分类。
 
-![demo](docs/media/demo.gif)
+![Roam Power Template Hub](https://raw.githubusercontent.com/dragonforce2010/roam-power-template-hub/main/docs/media/hero.png)
 
 ## 命令
 

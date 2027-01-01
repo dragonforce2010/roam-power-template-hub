@@ -1,12 +1,16 @@
 # Roam Power Template Hub
 
-**A searchable gallery for all your Roam templates — organise them in roam/templates/* category pages, preview before inserting, and fill variables like ${input:Client} and ${today} in one form.**
+**Stop hunting for that template. Type /Template Hub, search, preview, fill in the blanks once, press Enter. Works with the roam/templates you already have.**
 
-![Roam Power Template Hub](docs/media/hero.png)
+![Roam Power Template Hub](https://raw.githubusercontent.com/dragonforce2010/roam-power-template-hub/main/docs/media/market.gif)
 
-[简体中文说明](README.zh-CN.md)
+- 🔎 **Find it by name or by what is inside.**
+- 📝 **Blanks become one small form.** Client, date, status: asked once.
+- 📦 **No migration.** It reads the templates you already have.
 
-## Why
+[简体中文说明](https://github.com/dragonforce2010/roam-power-template-hub/blob/main/README.zh-CN.md)
+
+## The details
 
 - **Zero migration.** Reads Roam's own templates (`roam/templates`, `#roam/templates`) plus category pages like `roam/templates/Work/Meetings`.
 - **Find, preview, insert.** Fuzzy search over names, categories and content; favorites and recents; a live preview.
@@ -25,7 +29,7 @@
 2. Search, press Enter, fill the fields, press Enter again.
 3. Right-click any block → **Save as template** to add it to a category.
 
-![demo](docs/media/demo.gif)
+![Roam Power Template Hub](https://raw.githubusercontent.com/dragonforce2010/roam-power-template-hub/main/docs/media/hero.png)
 
 ## Commands
 
